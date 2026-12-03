@@ -1,0 +1,15 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Idiap Research Institute
+# SPDX-FileContributor: Sergio Burdisso <sergio.burdisso@idiap.ch>
+# SPDX-License-Identifier: MIT
+
+version = 1
+SPDX-PackageName = "llm-asr-document-only-adaptation"
+SPDX-PackageSupplier = "Idiap Research Institute"
+SPDX-PackageDownloadLocation = "https://github.com/idiap/llm-asr-document-only-adaptation"
+
+# The document-to-dialog prompt (Jinja2). It carries no inline header because any
+# added text would become part of the prompt sent to the LLM.
+[[annotations]]
+path = "docs2transcripts/prompts/*.j2"
+SPDX-FileCopyrightText = "Copyright © 2026 Idiap Research Institute"
+SPDX-License-Identifier = "MIT"

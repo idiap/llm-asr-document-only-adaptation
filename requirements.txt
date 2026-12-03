@@ -1,0 +1,35 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Idiap Research Institute
+# SPDX-FileContributor: Sergio Burdisso <sergio.burdisso@idiap.ch>
+# SPDX-License-Identifier: MIT
+
+# Versions used for the paper (Python 3.10).
+# OCTIS is installed separately, without its dependencies (see README): it pins
+# scikit-learn==1.1.0, which conflicts with HDBSCAN and UMAP, and the only part we use
+# (topic coherence) works with the versions below.
+
+# Both pipelines
+sdialog==0.4.9
+jinja2==3.1.6
+tqdm==4.70.0
+scikit-learn==1.7.2
+
+# transcripts2docs (topic discovery, labeling, entity extraction, document writing)
+numpy==1.26.4
+scipy==1.12.0
+joblib==1.5.3
+pandas==2.3.3
+pydantic==2.13.4
+langchain-core==1.5.3
+bertopic==0.17.4
+hdbscan==0.8.42
+umap-learn==0.5.12
+optuna==4.8.0
+pyldavis==3.4.1
+matplotlib==3.10.9
+plotly==6.9.0
+gensim==4.4.0
+nltk==3.10.2
+spacy==3.8.14
+contractions==0.1.73
+names-dataset==3.3.1
+frozendict==2.4.7
